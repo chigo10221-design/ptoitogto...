@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gameplay</title> 
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            padding-top: 50px;
+        }
+        .game-container {
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 400px;
+        }
+        input {
+            padding: 10px;
+            font-size: 16px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            border: 10px solid red;
+            border-radius: 10px;
+            padding: 10px 5px;
+            cursor: pointer;
+        }
+        .bc1 {
+            background-color: orange;
+        }
+        button:hover {
+            border: 15px solid aqua;
+            border-radius: 10px;
+            padding: 10px 5px;
+            transform: scale(1.1);
+        }
+        button:active {
+            border: 5px solid blue;
+            border-radius: 10px;
+            padding: 10px 5px;
+            transform: scale(0.39);
+        }
+        #feedback {
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="image.html">go back to stupid image</a> 
+    <br>
+    <a href="pro.html">go back to the beginning</a> 
+    <br><br>
+
+    <div class="game-container">
+        <!-- Question displays here -->
+        <h2 id="question-text">What is the opposite of something?</h2>
+        
+        <!-- HTML Input Field for answers -->
+        <input type="text" id="user-answer" placeholder="Type your answer here..." autocomplete="off">
+        <br><br>
+        
+        <button class="bc1" onclick="checkAnswer()">Submit <br> Answer</button>
+        
+        <!-- Feedback displays here instead of alerts -->
+        <div id="feedback"></div>
+    </div>
+
+    <strong><a href="shootzombie.html">next game</a></strong>
+
+    <script>
+        // Array of questions and answers
+        const quizData = [
+            { question: "something", answer: "nothing" },
+            { question: "hot", answer: "cold" },
+            { question: "up", answer: "down" },
+            { question: "left", answer: "right" },
+            { question: "dead", answer: "alive" },
+            { question: "good", answer: "bad" },
+            { question: "brave", answer: "scared" },
+            { question: "fire", answer: "water" },
+            { question: "light", answer: "dark" },
+            { question: "open", answer: "close" }
+        ];
+
+        let currentIndex = 0;
+
+        function loadQuestion() {
+            // Check if game is finished
+            if (currentIndex >= quizData.length) {
+                document.getElementById("question-text").innerText = "Game Over! You win!";
+                document.getElementById("user-answer").style.display = "none";
+                document.querySelector("button").style.display = "none";
+                return;
+            }
+            // Display next question
+            document.getElementById("question-text").innerText = `What is the opposite of ${quizData[currentIndex].question}?`;
+            document.getElementById("user-answer").value = ""; // Clear input field
+        }
+
+        function checkAnswer() {
+            let inputField = document.getElementById("user-answer");
+            let feedback = document.getElementById("feedback");
+            let userAnswer = inputField.value.toLowerCase().trim();
+            let correctAnswer = quizData[currentIndex].answer;
+
+            if (userAnswer === "") {
+                feedback.style.color = "orange";
+                feedback.innerText = "Please type an answer first!";
+                return;
+            }
+
+            if (userAnswer === correctAnswer) {
+                feedback.style.color = "green";
+                feedback.innerText = "You are correct!";
+                currentIndex++; // Move to next question
+                setTimeout(loadQuestion, 1500); // Wait 1.5 seconds before changing question
+            } else {
+                feedback.style.color = "red";
+                feedback.innerText = "You are wrong. Try again!";
+            }
+        }
+    </script>
+</body>
+</html>
