@@ -61,6 +61,12 @@
             color: blue;
         }
 
+        #blackwhite {
+            color: white;
+            font-weight: bold;
+            background-color: black;
+        }
+
     </style>
 </head>
 <body>
@@ -72,7 +78,7 @@
 
     <div class="game-container">
         <!-- Question displays here -->
-        <h2 id="question-text">What is the opposite of something?</h2>
+        <h2 id="question-text"> <em> What is the <span id = "blackwhite">opposite</span> of something? </em> </h2>
         
         <!-- HTML Input Field for answers -->
         <input type="text" id="user-answer" placeholder="Type your answer here..." autocomplete="off">
@@ -103,7 +109,7 @@
 
         let currentIndex = 0;
 
-        function loadQuestion() {
+        function loadQuestion() { 
             // Check if game is finished
             if (currentIndex >= quizData.length) {
                 document.getElementById("question-text").innerText = "Game Over! You win!";

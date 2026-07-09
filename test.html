@@ -7,26 +7,37 @@
 
 <style> 
    
-h1 {
-    color: #1100ff;
+.flex-container {
+    display: flex;
 }
 
-h2 {
-    color: rgb(100, 0, 127);
+/* this selector selects all divs inside of .flex-container */
+.flex-container div {
+  background: linear-gradient(to right, white, blue);
+  border: 5px solid red;
+  outline: 5px solid black;
+  color: black;
+  height: 100px;
+  flex: 1 1 10%;
+  /* flex: 1; */
 }
 
-h3 {
-    color: hsl(15, 82%, 56%);
+.flex-container .two {
+  flex: 2 1 0%;
 }
+
+
 
 </style>
 
 </head>
 <body>
 
-<h1>html</h1>
-<h2>html</h2>
-<h3>html</h3>
+<div class="flex-container">
+  <div class="one"></div>
+  <div class="two"></div>
+  <div class="three"></div>
+</div>
     
 </body>
 </html>
