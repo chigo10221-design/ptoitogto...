@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
+    <title>Image</title>
 
     <style>
         body{
@@ -27,8 +27,15 @@
         img{
             border: 5px solid red;
             border-radius: 50%;
-            box-shadow: 0 0 10px yellow, 0 0 20px blue;
+            box-shadow: 0 0 50px yellow, 0 0 100px blue;
+            
         }
+
+        em{
+            color: navy;
+        }
+
+
 
     </style>
 </head>
@@ -37,7 +44,77 @@
 <br>
    <a href="opposite.html">play</a>  
      
-     <img src="07-1401-12-58.png"  height="310" width="310">
+     <img src="firefoxwithaheart.png"  height="310" width="310">
+
+     <br>
+
+     <h1><em>here you can change the background color of the page by clicking on the buttons below:</em></h1>
+
+     <br>
+
+     
+     <button onclick="changeBackgroundColor('red')">red</button>
+     <button onclick="changeBackgroundColor('orange')">orange</button>
+     <button onclick="changeBackgroundColor('yellow')">yellow</button>
+     <button onclick="changeBackgroundColor('lime')">lime</button>
+     <button onclick="changeBackgroundColor('blue')">blue</button>
+     <button onclick="changeBackgroundColor('aqua')">aqua</button>
+     <button onclick="changeBackgroundColor('purple')">purple</button>
+     <button onclick="changeBackgroundColor('aqua')">aqua</button>
+     <button onclick="changeBackgroundColor('purple')">purple</button>
+     <button onclick="changeBackgroundColor('pink')">pink</button>
+     <button onclick="changeBackgroundColor('gold')">gold</button>
+     <button onclick="changeBackgroundColor('grey')">grey</button>
+     <button onclick="changeBackgroundColor('black')">black</button>
+     <button onclick="changeBackgroundColor('white')">white</button>
+     <button onclick="changeBackgroundColor('green')">green</button>
+     <button onclick="changeBackgroundColor('aquamarine')">aquamarine</button>
+     <button onclick="changeBackgroundColor('blueviolet')">blueviolet</button>
+     <button onclick="changeBackgroundColor('azure')">azure</button>
+     <button onclick="changeBackgroundColor('brown')">brown</button>
+     <button onclick="changeBackgroundColor('bisque')">bisque</button>
+     <button onclick="changeBackgroundColor('aliceblue')">aliceblue</button>
+     <button onclick="changeBackgroundColor('antiquewhite')">antiquewhite</button>
+     <button onclick="changeBackgroundColor('beige')">beige</button>
+     <button onclick="changeBackgroundColor('burlywood')">burlywood</button>
+     <button onclick="changeBackgroundColor('chocolate')">chocolate</button>
+     <button onclick="changeBackgroundColor('crimson')">crimson</button>
+     <button onclick="changeBackgroundColor('coral')">coral</button>
+     <button onclick="changeBackgroundColor('cornflowerblue')">cornflowerblue</button>
+     <button onclick="changeBackgroundColor('chartreuse')">chartreuse</button>
+     <button onclick="changeBackgroundColor('royalblue')">royalblue</button>
+     <button onclick="changeBackgroundColor('peachpuff')">peachpuff</button>
+     <button onclick="changeBackgroundColor('silver')">silver</button>
+     <button onclick="changeBackgroundColor('snow')">snow</button>
+     <button onclick="changeBackgroundColor('gray')">gray</button>
+
+     <br>
+
+     <button onclick="changeBackgroundColor('darkred')">darkred</button>
+     <button onclick="changeBackgroundColor('darkorange')">darkorange</button>
+     <button onclick="changeBackgroundColor('darkblue')">darkblue</button>
+     <button onclick="changeBackgroundColor('darkgrey')">darkgrey</button>
+     <button onclick="changeBackgroundColor('darkgreen')">darkgreen</button>
+     <button onclick="changeBackgroundColor('skyblue')">darkskyblue</button>
+     <button onclick="changeBackgroundColor('darkgray')">darkgray</button>
+
+     <br>
+
+     <button onclick="changeBackgroundColor('lightblue')">lightblue</button>
+     <button onclick="changeBackgroundColor('lightgrey')">lightgrey</button>
+     <button onclick="changeBackgroundColor('lightgreen')">llightgreen</button>
+     <button onclick="changeBackgroundColor('lightblue')">lightskyblue</button>
+     <button onclick="changeBackgroundColor('lightgray')">lightgray</button>
+
+
+<script>
+    function changeBackgroundColor(color){
+
+        document.body.style.backgroundColor = color;
+        document.body.style.buttonColor = color;
+
+    }
+</script>
 
 </body>
 </html>

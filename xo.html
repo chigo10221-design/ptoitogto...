@@ -1,0 +1,58 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head>     
+    <meta charset="UTF-8">     
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">     
+    <title>Document</title> 
+    
+    <style>          
+        #game-board {             
+            display: flex;             
+            flex-wrap: wrap;             /* Allows items to wrap to the next line */
+            gap: 10px;             
+            justify-content: center;             
+            align-items: center;             
+            margin: 150px auto 0 auto;
+            max-width: 350px;            /* Forces wrapping after exactly 3 items */
+        }          
+        #game-board div {             
+            background-color: black;             
+            border: 5px solid white;             
+            outline: 5px solid black;             
+            color: red;             
+            height: 100px;             
+            width: 100px;   
+            text-align: center;          
+                  
+        }      
+    </style>          
+    
+</head> 
+<body>      
+    
+    <!-- Cleaned up layout without broken <br> tags -->
+    <div id="game-board">          
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+    </div> 
+    
+    <script>
+        // Game logic will go here
+        let gameBoard = document.getElementById('game-board');
+        let cells = gameBoard.getElementsByTagName('div');
+        let currentPlayer = 'X'; 
+        let lastPlayer = 'Y';
+        let cellClicked = Array(9).fill(false); 
+        let gameState = Array(9).fill(null); 
+        let gameActive = true; 
+        let moves = 0; 
+
+        if (condition) {
+            
+        }
+        
+    </script>
+
+</body> 
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        body{
+            text-align: center;
+            background: black;
+        }
+
+        button{
+            color: red;
+            background: black;
+            border: 5px solid white;
+            border-radius: 10%;
+            box-shadow: 0 0 50px yellow, 0 0 100px blue;
+            margin: 10px;
+        }
+
+        button:hover{
+            color: yellow;
+            background: white;
+            border: 5px solid blue;
+            border-radius: 10%;
+            box-shadow: 0 0 50px yellow, 0 0 100px blue;
+            scale: 1.2;
+        }
+
+        button:active{
+            color: blue;
+            background: white;
+            border: 5px solid red;
+            border-radius: 10%;
+            box-shadow: 0 0 50px yellow, 0 0 100px blue;
+            scale: 0.39;
+        }
+
+        a{
+        color: red;
+        }
+
+        a:hover{
+            color: yellow;
+        }
+
+        a:active{
+            color: blue;
+        }
+
+        strong{
+            color: red;
+        }
+
+        em{
+            color: blue;
+        }
+
+    </style>
+
+</head>
+<body>
+     <strong><a href="shootzombie.html">previous game</a></strong>
+
+     <br>
+
+    <button  onclick="playGame()" > Play <br> Rock, <br> Paper, <br> Scissors </button>
+
+    <button onclick="playGame2()">Play <br> Fire, <br> Water, <br> Nature </button>
+
+    <button onclick="playGame3()">Play <br> Dog, <br> Cat, <br> Rat </button>
+
+
+        <br>
+
+    <strong><em>coins: <span id="coinCount">0</span></em></strong>
+
+     <br>
+
+    <strong><a href=".html">next game</a></strong>
+
+    <script>
+
+        let coins = 0;    
+
+        function playGame() {
+            const userChoice = prompt("Enter your choice (rock, paper, or scissors):").toLowerCase();
+            const choices = ["rock", "paper", "scissors"];
+            const computerChoice = choices[Math.floor(Math.random() * choices.length)];
+
+            let result = "";
+
+            if (userChoice === computerChoice) {
+                result = "It's a tie!";
+                coins += 1;
+            } else if (
+                (userChoice === "rock" && computerChoice === "scissors") ||
+                (userChoice === "paper" && computerChoice === "rock") ||
+                (userChoice === "scissors" && computerChoice === "paper")
+            ) {
+                result = "You win!";
+                coins += 2;
+            } else {
+                result = "You lose!";
+            }
+
+            alert(`You chose: ${userChoice}\nComputer chose: ${computerChoice}\n${result}`);
+            document.getElementById("coinCount").textContent = coins;
+        }
+
+        
+ 
+        
+
+        function playGame2() {
+            const userChoice = prompt("Enter your choice (fire, water, or nature):").toLowerCase();
+            const choices = ["fire", "water", "nature"];
+            const computerChoice = choices[Math.floor(Math.random() * choices.length)];
+
+            let result = "";
+            
+if (coins < 10) {
+
+            alert("You need at least 10 coins to play the next game.");
+            return;
+        } else {
+            coins -= 10;
+        }
+        
+            if (userChoice === computerChoice) {
+                result = "It's a tie!";
+                coins += 5;
+            } else if (
+                (userChoice === "fire" && computerChoice === "nature") ||
+                (userChoice === "water" && computerChoice === "fire") ||
+                (userChoice === "nature" && computerChoice === "water")
+            ) {
+                result = "You win!";
+                coins += 10;
+            } else {
+                result = "You lose!";
+            }
+
+            alert(`You chose: ${userChoice}\nComputer chose: ${computerChoice}\n${result}`);
+            document.getElementById("coinCount").textContent = coins;
+        
+
+        }
+
+        function playGame3() {
+            const userChoice = prompt("Enter your choice (dog, cat, or rat):").toLowerCase();
+            const choices = ["dog", "cat", "rat"];
+            const computerChoice = choices[Math.floor(Math.random() * choices.length)];
+
+            let result = "";
+
+            if (userChoice === computerChoice) {
+                result = "It's a tie!";
+            } else if (
+                (userChoice === "dog" && computerChoice === "cat") ||
+                (userChoice === "cat" && computerChoice === "rat") ||
+                (userChoice === "rat" && computerChoice === "dog")
+            ) {
+                result = "You win!";
+                coins += 15;
+            } else {
+                result = "You lose!";
+            }
+
+            alert(`You chose: ${userChoice}\nComputer chose: ${computerChoice}\n${result}`);
+            document.getElementById("coinCount").textContent = coins;
+        }
+
+    </script>
+
+</body>
+</html>
