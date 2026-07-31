@@ -19,7 +19,7 @@
             box-shadow: 0 0 50px yellow, 0 0 100px blue;
             margin: 10px;
             cursor: pointer;
-            transition: transform 0.2s, background-color 0.2s, color 0.2s, border-color 0.2s;
+           
         }
 
         button:hover {
@@ -70,6 +70,7 @@
     <button onclick="playGame2()">Play <br> Fire, <br> Water, <br> Nature </button>
     <button onclick="playGame3()">Play <br> Dog, <br> Cat, <br> Rat </button>
     <button onclick="playGame4()">Play <br> Hero, <br> Villain, <br> Sidekick  </button>
+    <button onclick="playGame5()">Play <br>Guess <br> Number <br> Game</button>
     
     <br><br>
     <strong><em>coins: <span id="coinCount">0</span></em></strong>
@@ -139,7 +140,7 @@
             }
 
             // Deduct entry fee after verifying input validity
-            coins -= 10;
+            
             const computerChoice = choices[Math.floor(Math.random() * choices.length)];
             let result = "";
 
@@ -175,7 +176,7 @@
 
             if (!choices.includes(userChoice)) {
                 alert("Invalid choice! Please choose dog, cat, or rat.");
-                coins -= 1; // Deduct 1 coin for invalid input
+                coins -= 10; // Deduct 1 coin for invalid input
                 updateUI();
 
                 return;
@@ -218,13 +219,13 @@
 
             if (!choices.includes(userChoice)) {
                 alert("Invalid choice! Please choose hero, villain, or sidekick.");
-                coins -= 950; // Deduct 1 coin for invalid input
+                coins -= 50; // Deduct 1 coin for invalid input
                 updateUI();
                 return;
             }
 
             // Deduct entry fee after verifying input validity
-            coins -= 100;
+            
             const computerChoice = choices[Math.floor(Math.random() * choices.length)];
             let result = "";
 
@@ -245,6 +246,13 @@
             alert(`You chose: ${userChoice}\nComputer chose: ${computerChoice}\n${result}`);
             updateUI();
         }
+
+        function playGame5{
+            if (coins < ) {
+                
+            }
+        }
+
     </script>
 </body>
 </html>
