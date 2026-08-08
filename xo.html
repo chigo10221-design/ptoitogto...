@@ -2,14 +2,23 @@
 <html lang="en"> 
 <head>     
     <meta charset="UTF-8">     
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">     
-    <title>Document</title> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <link rel="icon" type="image/png" href="game.png">  
+    <title> xo</title> 
     
-    <style>          
+    <style> 
+    
+        body {             
+            text-align: center;             
+            background: black;             
+            font-family: Arial, sans-serif;         
+        }
+
+
         #game-board {             
             display: flex;             
             flex-wrap: wrap;             /* Allows items to wrap to the next line */
-            gap: 10px;             
+            gap: 0px;             
             justify-content: center;             
             align-items: center;             
             margin: 150px auto 0 auto;
@@ -24,11 +33,25 @@
             width: 100px;   
             text-align: center;          
                   
-        }      
+        }   
+        
+        a{
+            color: red;
+        }
+
+        a:hover{
+            color: yellow;
+        }
+
+        a:active{
+            color: blue;
+        }
     </style>          
     
 </head> 
-<body>      
+<body>  
+    
+    <strong><a href="popupgames.html">previous game</a></strong>
     
     <!-- Cleaned up layout without broken <br> tags -->
     <div id="game-board">          
@@ -36,6 +59,8 @@
         <div></div><div></div><div></div>
         <div></div><div></div><div></div>
     </div> 
+
+    <strong><a href="nextgame.html">next game</a></strong>
     
     <script>
         // Game logic will go here
@@ -48,7 +73,11 @@
         let gameActive = true; 
         let moves = 0; 
 
-     currentPlayer.addEventListener(mousemove)
+     currentPlayer.addEventListener(mousemove, function() {
+        if (gameActive) {
+            // Game logic for mouse movement
+        }
+     });
         
     </script>
 

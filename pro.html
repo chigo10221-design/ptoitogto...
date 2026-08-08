@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr">
     <head>
-    <meta char="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Webpage (obviosly not)</title>
+      <link rel="icon" type="image/png" href="elctric.png">
+    <title> First Webpage (obviosly not)</title>
 
 <style>
 body{
@@ -72,26 +73,48 @@ ul{
       
 
         .tags div{
-            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 10px;
             text-align: center;
-            margin: 10px;
+            margin-bottom: 50px;
+            margin-left: 725px;
             color: white;
             outline: 5px solid white;
             border: 4px solid black;
             background-color: white;
-            width: 1515px;
+            width: 50px;
             height: 50px;
         }
 
         thead, tr, table, th, td {
-            border: 5px solid white;
+           border: 5px solid white;
             border-collapse: collapse;
             padding: 10px;
             text-align: center;
             justify-content: center;
             color: white;
-            margin-left: 555px;
+            margin-left: 450px;
+            border-style: solid;
+            border-color: white;
         }
+
+        tr:nth-child(even) {
+  background-color: gray;
+}
+
+tr:hover{
+  background-color: red;
+
+}
+
+tr:active{
+    background-color: blue;
+}
+
+
+
 
 
 </style>
@@ -140,6 +163,11 @@ ul{
                 <h1><em><li>listed</li></em></h1>
               </ul>
 <br>
+<h2>a void element is an element that does not have a closing tag</h2>
+
+
+<h2>here is a table that shows the meaning of some codes in html and their actions and if they are void or not void</h2>
+
 <table>
 
 
@@ -214,14 +242,48 @@ ul{
         <td>not void</td>
 
     </tr>
-
+    <tr>
+        <td>&lt;mark&gt;</td>
+        <td>is usually used to make the text highlighted</td>
+        <td>not void</td>
+    </tr>
+    <tr>
+        <td>&lt;br&gt;</td>
+        <td>is usually used to make a line break</td>
+        <td>void</td>
+    </tr>
+    <tr>
+        <td>&lt;hr&gt;</td>
+        <td>is usually used to make a horizontal line</td>
+        <td>void</td>
+    </tr>
+    <tr>
+        <td>&lt;a&gt;</td>
+        <td>is usually used to make a link</td>
+        <td>not void</td>
+    </tr>
+    <tr>
+        <td>&lt;img&gt;</td>
+        <td>is usually used to make an image</td>
+        <td>void</td>
+    </tr>
+    <tr>
+        <td>&lt;table&gt;</td>
+        <td>is usually used to make a table</td>
+        <td>not void</td>
+    </tr>
+       <tr>
+        <td>&lt;video&gt;</td>
+        <td>is usually used to make a video</td>
+        <td>not void</td>
+    </tr>
 </table>
 
 <br>
 
 <hr>
 
-             <h2> <em> <em>go to </em>  <a target="__blank" href="https://codepen.io/mawuena/pen/NWRQNay">codepen</a><em> and start coding</em> <em> or do</em> <a id="scratch-link" target="__blank" href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://scratch.mit.edu/&ved=2ahUKEwifgd6FiraVAxWgXEEAHS1zAZMQFnoECA4QAQ&usg=AOvVaw1ecUnbY5mOv-9N1Hi533P-">scratch</a> <em> and start coding</em> </em> </h2>
+             <h2> <em> <em>go to </em>  <a target="__blank" href="https://codepen.io/mawuena/pen/NWRQNay">codepen</a><em> and start coding</em> </h2>
               <h2><em><a href="image.html">my good image</a></em></h2>
 
         <!--these are just some codes i know (this is not all)-->
