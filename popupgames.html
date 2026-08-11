@@ -60,6 +60,38 @@
         em {
             color: blue;
         }
+
+        #coinmessage {
+            color: yellow;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        div#coin-icon {
+            font-size: 30px;
+            margin-top: 20px;
+        }
+
+        h1 {
+            color: white;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        *{
+            font-family: "Cinzel Decorative", cursive;
+            font-size: large;
+            text-align: center;
+        }
+
+        iframe{
+            border: 5px solid white;
+            margin: 10px;
+            width: 70vw;
+            height: 30vw;
+            background-color: white;
+        }
+
     </style>
 </head>
 <body>
@@ -72,19 +104,65 @@
     <button onclick="playGame3()">Play <br> Dog, <br> Cat, <br> Rat </button>
     <button onclick="playGame4()">Play <br> Hero, <br> Villain, <br> Sidekick  </button>
     <button onclick="playGame5()">Play <br>Guess <br> Number <br> Game</button>
+
     
     <br><br>
     <strong><em>coins: <span id="coinCount">0</span></em></strong>
     <br><br>
 
+    
+
     <strong><a href="xo.html">next game</a></strong>
+
+    <br>
+    
+<div id="coin-icon" style="cursor: pointer; user-select: none;">🪙</div>
+
+<h1 id="coinmessage"></h1>
+
+<button type="button"
+onclick="document.getElementById('demo').innerHTML = Date()">
+Click me to display Date and Time.</button>
+
+<h1 id="demo"></h1>
+
+if you want to play the games, click on the buttons above. You can earn coins by playing the games. The more you play, the more coins you can earn!
+<br>
+<iframe src="shootzombie.html" frameborder="4"></iframe>
+
 
     <script>
         let coins = 0;
+        let coinIcon = document.getElementById("coin-icon");
+        let coinMessage = document.getElementById("coinmessage");
+
+        coinIcon.addEventListener("click", function() {
+            coins += 1;
+            updateUI();
+            coinMessage.textContent = "You earned 1 coin! Total coins: " + coins;
+            setTimeout(() => {
+                coinMessage.textContent = ""; // Clear the message after 3 seconds
+            }, 3000);
+        
+        });
+
+        coinIcon.addEventListener("dblclick", function() {
+            coins += 5;
+            updateUI();
+            coinMessage.textContent = "You earned 5 coins! Total coins: " + coins;
+            setTimeout(() => {
+                coinMessage.textContent = ""; // Clear the message after 3 seconds
+            }, 3000);
+            
+        
+        });
+        
+
 
         function updateUI() {
-            document.getElementById("coinCount").textContent = coins;
-        }
+            document.getElementById("coinCount").innerText = coins;
+    }
+
 
         function playGame() {
             const rawInput = prompt("Enter your choice (rock, paper, or scissors):");
@@ -117,7 +195,7 @@
                 result = "You lose!";
             }
 
-            alert(`You chose: ${userChoice}\nComputer chose: ${computerChoice}\n${result}`);
+            alert("You chose:" + userChoice + "\nComputer chose: " + computerChoice + "\n" + result);
             updateUI();
         }
 
@@ -126,6 +204,8 @@
                 alert("You need at least 10 coins to play this tier.");
                 return;
             }
+
+            coins -= 10; // Deduct entry fee for tier 2
 
             const rawInput = prompt("Enter your choice (fire, water, or nature):");
             if (!rawInput) return;
@@ -159,7 +239,7 @@
                 result = "You lose!";
             }
 
-            alert(`You chose: ${userChoice}\nComputer chose: ${computerChoice}\n${result}`);
+            alert("You chose:" + userChoice + "\nComputer chose: " + computerChoice + "\n" + result);
             updateUI();
         }
 
@@ -168,6 +248,8 @@
                 alert("You need at least 50 coins to play this tier.");
                 return;
             }
+
+            coins -= 50; // Deduct entry fee for tier 3
 
             const rawInput = prompt("Enter your choice (dog, cat, or rat):");
             if (!rawInput) return;
@@ -184,7 +266,7 @@
             }
 
             // Deduct entry fee after verifying input validity
-            coins -= 20;
+            
             const computerChoice = choices[Math.floor(Math.random() * choices.length)];
             let result = "";
 
@@ -202,15 +284,19 @@
                 result = "You lose!";
             }
 
-            alert(`You chose: ${userChoice}\nComputer chose: ${computerChoice}\n${result}`);
+            alert("You chose:" + userChoice + "\nComputer chose: " + computerChoice + "\n" + result);
             updateUI();
         }
+
+        
 
         function playGame4() {
             if (coins < 100) {
                 alert("You need at least 100 coins to play this tier.");
                 return;
             }
+
+            coins -= 100; // Deduct entry fee for tier 4
 
             const rawInput = prompt("Enter your choice (hero, villain, or sidekick):");
             if (!rawInput) return;
@@ -244,7 +330,7 @@
                 result = "You lose!";
             }
 
-            alert(`You chose: ${userChoice}\nComputer chose: ${computerChoice}\n${result}`);
+            alert("You chose:" + userChoice + "\nComputer chose: " + computerChoice + "\n" + result);
             updateUI();
         }
 
@@ -254,6 +340,8 @@
                 return;
                 
             }
+
+            coins -= 125; // Deduct entry fee for tier 5
 
             const rawInput = prompt("guess the number between 1 and 10:");
              if (!rawInput) return;
@@ -270,7 +358,7 @@
 
             if (userGuess === secretNumber) {
                 result = "You win!";
-                coins = coins * secretNumber; // Multiply coins by the secret number
+                coins = coins * secretNumber * 10; // Multiply coins by the secret number
             } else {
                 result = "You lose!";
             }
@@ -278,6 +366,8 @@
             alert("You guessed: " + userGuess + "\nSecret number: " + secretNumber + "\n" + result);
             updateUI();
         }
+
+
 
     </script>
 </body>
