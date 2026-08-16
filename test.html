@@ -4,136 +4,138 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
 
-<style> 
-   
-.flex-container {
-    display: flex;
-}
+      body{
+        text-align: center;
+      }
 
-.flex-container {
-  flex-direction: row;
-}
+        .flex-container {
+            display: flex;
+            flex-direction: row;
+        }
 
-.container {
-    display: flex;
-}
+        .flex-container div {
+            background: blue;
+            border: 5px solid red;
+            outline: 5px solid red;
+            color: red;
+            height: 100px;
+            width: 100px;
+            flex-shrink: 1;
+            box-shadow: 0 0 100px yellow;
+            margin-bottom: 50px;
+            border-radius: 8px; 
+        }
 
-.container {
-  flex-direction: row;
-}
+        .flex-container .two {
+            flex-grow: 2;
+            flex-shrink: 0;
+        }
 
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            height: 140px;
+            padding: 16px;
+            background: white;
+            border: 4px solid black;
+            outline: 4px solid black;
+            color: white;
+        }
 
+        .container div {
+            background: black;
+            border: 5px solid white;
+            outline: 5px solid black;
+            color: black;
+            height: 100px;
+            width: 100px;
+            flex-shrink: 1;
+        }
 
-/* this selector selects all divs inside of .flex-container */
-.flex-container div {
-  background:  blue;
-  border: 5px solid red;
-  outline: 5px solid red;
-  color: red;
-  height: 100px;
-  width: 100px;
-  flex-shrink: 1;
-  box-shadow: 0 0 100px yellow;
-  margin-bottom: 50px
-  css rounded corners
-  /* flex: 1; */
-}
-
-.flex-container .two {
-  flex-grow: 2;
-  flex-shrink: 0;
-
-}
-
-.container {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  gap: 100px;
-}
-
-.container div {
- background: black;
-  border: 5px solid white;
-  outline: 5px solid black;
-  color: black;
-  height: 100px;
-  width: 100px;
-  flex-shrink: 1;
-}
-
-
-.container {
-  height: 140px;
-  padding: 16px;
-  background: white;
-  border: 4px solid black;
-  outline: 4px solid black;
-  color: white;
-  display: flex;
-}
-
-.item {
-  width: 60px;
-  height: 60px;
-  border: 4px solid red;
-  background: blue;
-  border-radius: 50%;
-  box-shadow: 0 0 100px grey;
-}
-
-</style>
-
+        .item {
+            width: 60px;
+            height: 60px;
+            border: 4px solid red;
+            background: blue;
+            border-radius: 50%;
+            box-shadow: 0 0 100px grey;
+        }
+    </style>
 </head>
 <body>
 
-<div class="flex-container">
-  <div class="one"></div>
-  <div class="two"></div>
-  <div class="three"></div>
-</div>
+    <div class="flex-container">
+        <div class="one"></div>
+        <div class="two"></div>
+        <div class="three"></div>
+    </div>
 
-<br>
+    <br>
 
-<div class="container">
-  <div class="item"></div>
-  <div class="item"></div>
-  <div class="item"></div>
-</div>
-      
+    <div class="container">
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+    </div>
 
+    <hr>
 
+    <label for="input">what is the password</label><br>
+    <!-- Added oninput listener to correctly trigger button color logic -->
+    <input id="input" type="text" oninput="inputvalue()">
+    <button onclick="passwd()" type="button" id="button" style="background-color: red; ">submit</button><br>
+    <strong id="text"></strong>
 
+    <script>
+        let firstname = "Bryan";
+        let lastname = "Anthony";
+        const destination = "pro.html";
+        let text = document.getElementById('text')
+                
+        let input = document.getElementById('input');
+        let password = "9310"; 
+        let button = document.getElementById('button');
 
-<script>
+        function passwd() {
+            if (input.value === password) {
+                window.location.href = destination;
+                text.textContent = "correct";
+            } else {
+                button.style.backgroundColor = "red";
+                input.value = "";
+                text.textContent = "that is wrong";
+            }
+        }
 
-let firstname = "Bryan";
+        function inputvalue() {
+          if (input.value.trim() !== "") {
+              button.style.backgroundColor = "lime";
+          } else {
+              button.style.backgroundColor = "red";
+          }
+        }
 
-let lastname = "Anthony";
+        const age = 9;
+        console.log(age);
+        console.log(firstname + " " + lastname);
 
-const age = 9;
+        function favoriteAnimal(animal) {
+            return animal + "is my favorite animal ";
+        }
 
-
-
-console.log(age);
-
-
-console.log(firstname + " " + lastname); 
-
-function favoriteAnimal(animal) {
-   return animal + "is my favorite animal ";
-}
-
-const message = favoriteAnimal("🐺 Wolf 🐺 ");
-
-console.log(message);
-
-</script>
-
-
-
-    
+        const message = favoriteAnimal("🐺 Wolf 🐺 ");
+        console.log(message);
+    </script>
 </body>
 </html>
