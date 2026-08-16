@@ -20,8 +20,12 @@
             box-shadow: 0 0 50px yellow, 0 0 100px blue;
             margin: 10px;
             cursor: pointer;
+            padding: 10px;
+            font-size: larger;
            
         }
+
+        
 
         button:hover {
             color: yellow;
@@ -84,17 +88,40 @@
             text-align: center;
         }
 
-        iframe{
+        #coinCount{
+            color: yellow;
+        }
+
+
+        #xpbox{
+            float: right;
+            padding: 10px;
+            margin-right: 15px;
+
+        }
+
+        details{
+            color: white;
+            float: right;
+        }
+
+        table,th,thead,td,tr{
+            
             border: 5px solid white;
-            margin: 10px;
-            width: 70vw;
-            height: 30vw;
-            background-color: white;
+            margin-left: 680px;
+            color: white;
+            padding: 5px;
+            border-collapse: collapse;
+            
         }
 
     </style>
 </head>
-<body>
+<body> 
+    
+    <details><summary>check xp</summary>
+        <div id="xpbox"> <strong><em>xp: <span id="xp">99</span></em></strong></div>
+    </details>
 
     <strong><a href="shootzombie.html">previous game</a></strong>
     <br><br>
@@ -105,9 +132,12 @@
     <button onclick="playGame4()">Play <br> Hero, <br> Villain, <br> Sidekick  </button>
     <button onclick="playGame5()">Play <br>Guess <br> Number <br> Game</button>
 
-    
+    <br><br>
+  
     <br><br>
     <strong><em>coins: <span id="coinCount">0</span></em></strong>
+    <br><br>
+    <strong><em>level: <span id="level">0</span></em></strong>
     <br><br>
 
     
@@ -116,52 +146,107 @@
 
     <br>
     
-<div id="coin-icon" style="cursor: pointer; user-select: none;">🪙</div>
+<button disabled ><div id="coin-icon" style="cursor: pointer; user-select: none;">🪙</div>u nd to be at list up to lvl 10 or over <br> bt efct wl stp at lvl 31</button>
 
 <h1 id="coinmessage"></h1>
 
 <button type="button"
-onclick="document.getElementById('demo').innerHTML = Date()">
+onclick="document.getElementById('time').innerHTML = Date()">
 Click me to display Date and Time.</button>
 
-<h1 id="demo"></h1>
+<h1 id="time"></h1>
 
-if you want to play the games, click on the buttons above. You can earn coins by playing the games. The more you play, the more coins you can earn!
+
+<h1>if you want to play the games, click on the buttons above. You can earn coins by playing the games. The more you play, the more coins you can earn!</h1>
 <br>
-<iframe src="shootzombie.html" frameborder="4"></iframe>
+
+<button onclick=""></button>
 
 
     <script>
         let coins = 0;
+        let level = 1;
         let coinIcon = document.getElementById("coin-icon");
         let coinMessage = document.getElementById("coinmessage");
+        let xp = 99;
 
         coinIcon.addEventListener("click", function() {
-            coins += 1;
+
+        if(level === 10|| level < 30 || level === 30){
+            coins = 10;
             updateUI();
             coinMessage.textContent = "You earned 1 coin! Total coins: " + coins;
-            setTimeout(() => {
-                coinMessage.textContent = ""; // Clear the message after 3 seconds
-            }, 3000);
-        
-        });
-
-        coinIcon.addEventListener("dblclick", function() {
-            coins += 5;
-            updateUI();
-            coinMessage.textContent = "You earned 5 coins! Total coins: " + coins;
-            setTimeout(() => {
-                coinMessage.textContent = ""; // Clear the message after 3 seconds
-            }, 3000);
+            alert("You earned 1 coin! Total coins: " + coins);
             
-        
-        });
+
+        }});
+
         
 
+     if (xp >= 0) {
+    document.getElementById("xpbox").style.border = "5px solid red";
+}else if (xp >= 10) {
+    document.getElementById("xpbox").style.border = "5px solid darkorange";
+    coins += 1;
+    updateUI()
+} else if (xp >= 25) {
+    document.getElementById("xpbox").style.border = "5px solid orange";
+    coins += 2;
+    updateUI()
+} else if (xp >= 30) {
+    document.getElementById("xpbox").style.border = "5px solid goldenrod";
+    coins += 3;
+    updateUI()
+} else if (xp >= 45) {
+    document.getElementById("xpbox").style.border = "5px solid gold";
+    coins += 4;
+    updateUI()
+} else if (xp >= 50) {
+    document.getElementById("xpbox").style.border = "5px solid yellow";
+    coins += 5;
+    updateUI()
+} else if (xp >= 65) {
+    document.getElementById("xpbox").style.border = "5px solid yellowgreen";
+    coins += 6;
+    updateUI()
+} else if (xp >= 75) {
+    document.getElementById("xpbox").style.border = "5px solid chartreuse";
+    coins += 7;
+    updateUI()
+} else if (xp >= 95 ) {
+    document.getElementById("xpbox").style.border = "5px solid lime";
+    coins += 10;
+    coins += 9;
+    updateUI()
+}
+
+        
 
         function updateUI() {
             document.getElementById("coinCount").innerText = coins;
     }
+
+     function updateUI2() {
+            document.getElementById("level").innerText = level;
+    }
+
+    function updateUI3() {
+            document.getElementById("xp").innerText = xp;
+    }
+      
+   function levelup() {
+    
+    
+        if (xp >= 100) {
+    xp = 0;
+    level++
+    updateUI2();
+    updateUI3();
+}
+
+ } 
+
+
 
 
         function playGame() {
@@ -183,14 +268,16 @@ if you want to play the games, click on the buttons above. You can earn coins by
 
             if (userChoice === computerChoice) {
                 result = "It's a tie!";
-                coins += 1;
+                 coins = (coins + 0.5) * level;
             } else if (
                 (userChoice === "rock" && computerChoice === "scissors") ||
                 (userChoice === "paper" && computerChoice === "rock") ||
                 (userChoice === "scissors" && computerChoice === "paper")
             ) {
                 result = "You win!";
-                coins += 2;
+                 coins = (coins + 1) * level;
+                xp += 5;
+                updateUI3()
             } else {
                 result = "You lose!";
             }
@@ -200,12 +287,12 @@ if you want to play the games, click on the buttons above. You can earn coins by
         }
 
         function playGame2() {
-            if (coins < 10) {
-                alert("You need at least 10 coins to play this tier.");
+            if (coins < 5) {
+                alert("You need at least 5 coins to play this tier.");
                 return;
             }
 
-            coins -= 10; // Deduct entry fee for tier 2
+            coins -= 5; // Deduct entry fee for tier 2
 
             const rawInput = prompt("Enter your choice (fire, water, or nature):");
             if (!rawInput) return;
@@ -227,14 +314,16 @@ if you want to play the games, click on the buttons above. You can earn coins by
 
             if (userChoice === computerChoice) {
                 result = "It's a tie!";
-                coins += 5;
+                coins = (coins + 5) * level;
             } else if (
                 (userChoice === "fire" && computerChoice === "nature") ||
                 (userChoice === "water" && computerChoice === "fire") ||
                 (userChoice === "nature" && computerChoice === "water")
             ) {
                 result = "You win!";
-                coins += 10;
+                xp += 15;
+                updateUI3()
+                 coins = (coins + 10) * level;
             } else {
                 result = "You lose!";
             }
@@ -272,14 +361,16 @@ if you want to play the games, click on the buttons above. You can earn coins by
 
             if (userChoice === computerChoice) {
                 result = "It's a tie!";
-                // Optional: add tie prize for tier 3 if needed
+                coins = (coins + 10) * level;// Optional: add tie prize for tier 3 if needed
             } else if (
                 (userChoice === "dog" && computerChoice === "cat") ||
                 (userChoice === "cat" && computerChoice === "rat") ||
                 (userChoice === "rat" && computerChoice === "dog")
             ) {
                 result = "You win!";
-                coins += 20; // Prize for winning tier 3
+                xp += 25;
+                updateUI3()
+                coins = (coins + 20) * level; // Prize for winning tier 3
             } else {
                 result = "You lose!";
             }
@@ -318,14 +409,16 @@ if you want to play the games, click on the buttons above. You can earn coins by
 
             if (userChoice === computerChoice) {
                 result = "It's a tie!";
-                coins += 12.5;
+                coins = (coins + 12.5) * level;
             } else if (
                 (userChoice === "hero" && computerChoice === "villain") ||
                 (userChoice === "villain" && computerChoice === "sidekick") ||
                 (userChoice === "sidekick" && computerChoice === "hero")
             ) {
                 result = "You win!";
-                coins += 25;
+                coins = (coins + 25) * level;
+                xp += 50;
+                updateUI3()
             } else {
                 result = "You lose!";
             }
@@ -359,6 +452,8 @@ if you want to play the games, click on the buttons above. You can earn coins by
             if (userGuess === secretNumber) {
                 result = "You win!";
                 coins = coins * secretNumber * 10; // Multiply coins by the secret number
+                xp = xp * secretNumber * 10 * level;
+                updateUI3()
             } else {
                 result = "You lose!";
             }
@@ -372,4 +467,4 @@ if you want to play the games, click on the buttons above. You can earn coins by
     </script>
 </body>
 </html>
-\
+
