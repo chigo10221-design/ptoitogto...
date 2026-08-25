@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="animal.png">
+    <title>Animals</title>
+
+    <style>
+        a{
+            color: blue;
+            text-decoration: none;
+        }
+        
+        a:hover{
+            color: red;
+        }
+
+        a:active{
+            color: yellow;
+        }
+
+        nav {
+            border: 3px double black;
+        }
+
+        hr{
+            border: 1px solid black;
+        }
+
+        img:hover{
+            transform: scale(1.5);
+        }
+
+        img:active{
+            transform: scale(2);
+        }
+
+        button{
+            padding: 15px 5px;
+            border: 5px double black;
+            border-radius: 10px;
+            color: white;
+            background: linear-gradient(to right, aqua, rgb(234, 0, 255) );
+        }
+
+        button:hover{
+            background: linear-gradient(to right, red, blue );
+        }
+
+        button:active{
+            background: linear-gradient(to right, purple, yellow );
+        }
+
+        h1{
+            border: 5px solid rgb(87, 87, 87);
+            background-color: rgb(196, 196, 196);
+        }
+
+        section{
+            background: rgb(177, 177, 177);
+            border: 5px solid rgb(63, 63, 63);
+        }
+
+        hr{
+            border: 1px solid grey ;
+        }
+
+        
+
+
+    </style>
+
+</head>
+<body>
+
+     
+    
+  <nav id="nav" style="float: left; background-color: gray; padding: 5px;position: fixed;">
+    <ul style="list-style-type: none; margin: 0; padding: 0;">
+        <li><a href="#velvetworms">Velvet worms</a></li>
+        <hr>
+        <li><a href="#scorpions">Scorpions</a></li>
+        <hr>
+        <li><a href="#spiders">Spiders</a></li>
+        <hr>
+        <li><a href="#dogs">Dogs</a></li>
+        <hr>
+        <li><a href="#cats">Cats</a></li>
+        <hr>
+        <li><a href="#centipedes">Centipedes</a></li>
+        <hr>
+    </ul>
+</nav> 
+
+<h1 style="text-align: center;">About animals <br> <label for="color">click to change background color</label> <br> <input onchange="changeBackgroundColor2(this.value)" value="#000000" type="color" name="color" id="color"> <br> <button id="modebtn" onclick="togglemode()"> Turn dark Mode</button></h1> 
+
+
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="velvetworms">Velvet worms</h2>
+    <p style="margin-left: 50px;">Velvet worms are colorful and weird body spitting gum worms they are also invertibrates. They live in the africian rainforest because they can only survive moist places if the place is not moist then they will dry up and die. another name for them is Onychophora want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Onychophora">velvet worm</a> here. <details><summary></summary>(i call them alien worms beause of how they look and thats how i heard them named)</details></p>
+    <p>here is a picture of them:</p><img src="velvet worms.png" style="color: gray;" alt="velvet worm" height="250"><img src="velvet worm 2.png" style="color: gray;" alt="and second velvet worm" height="250">  
+</section> 
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="scorpions">Scorpions</h2>
+    <p style="margin-left: 50px;"> Scorpions are predatory arachnids with eight legs with a pair of pincers and a narrow, segmented tail, often carried in a forward curve over the back and always ending with a stinger.  want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Scorpions">scorpions</a> here. </p>
+    <p> here is a picture of them:</p><img src="scorpions.png" style="color: grey;" alt="scorpion" height="250" width="350"> <img src="scorpion2.png" style="color: grey;" alt="and second scorpion" height="250" width="350">
+</section> 
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="spiders">Spiders</h2>
+    <p style="margin-left: 50px;"> Spider are eight-legged air-breathing animal. It is an arachnid , not an insect. Spiders have two body parts, fangs to inject venom, and special glands to make silk. They live all over the world and help control bug numbers. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Spiders">spiders</a> here. </p>
+    <p>here is a picture of them:</p><img src="spider.png" style="color: grey;" alt="spider" height="250" width="350"> <img src="spider2.png" style="color: grey;" alt="and second spider" height="250" width="350"> 
+</section>
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="dogs">Dogs</h2>
+    <p style="margin-left: 50px;"> Dogs are domesticated descendant of wolves. Also called the domestic dog,they are mammals, it was selectively bred during the Late Pleistocene by hunter-gatherers. Dogs and the modern gray wolf share a common ancestor. they are, four-legged meat-eating mammal with fur and a tail. People keep dogs as pets or train them to work, hunt, and guard. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Dogs">dog</a> here. </p>
+    <p>here is a picture of them:</p><img src="dogs.png" style="color: grey;" alt="dog" height="250" width="350"><img src="dog2.png" style="color: grey;" alt=" and second dog" height="250" width="350"> 
+</section>
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="cats">Cats</h2>
+    <p style="margin-left: 50px;"> Cats are small, furry, meat-eating animal with four legs, a tail, and sharp claws. People often keep cats as house pets or to catch mice. The word can also mean any animal in the cat family, such as a lion or a tiger. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Cats">cat</a> here. </p>
+    <p>here is a picture of them:</p><img src="cat.png" style="color: grey;" alt="cat" height="250" width="250"><img src="cat2.png" style="color: grey;" alt=" and second cat" height="250" width="250"> 
+</section>
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="centipedes">Centipedes</h2>
+    <p style="margin-left: 50px;"> Centipedes are predatory arthropods belonging to the class Chilopoda of the subphylum Myriapoda, an arthropod group which includes millipedes and other multi-legged animals. Centipedes are elongated segmented animals with one pair of legs per body segment. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Centipedes">centiedes</a> here. </p>
+    <p>here is a picture of them:</p><img src="centipedes.png" style="color: grey;" alt="centipede" height="250" width="350"><img src="centipedes2.png" style="color: grey;" alt=" and second centipede" height="250" width="350"> 
+</section>
+
+<script>
+    function togglemode() {
+        let body = document.body;
+        let btn = document.getElementById('modebtn');
+        let nav = document.getElementById('nav')
+        
+        // Checks current background color and toggles it
+        if (body.style.backgroundColor === "black") {
+
+            body.style.backgroundColor = "white";
+            body.style.color = "black";
+            btn.textContent = "Turn dark Mode";
+            nav.style.backgroundColor = "black";
+
+        } else {
+
+            body.style.backgroundColor = "black";
+            body.style.color = "white";
+            btn.textContent = "Turn light Mode";
+            nav.style.backgroundColor = "white";
+
+        }
+    }
+
+       function changeBackgroundColor2(type){
+        document.body.style.backgroundColor = type;
+
+        
+    }
+
+    
+</script>
+
+<a href="test.html">go back to begining</a>
+
+</body>
+</html>

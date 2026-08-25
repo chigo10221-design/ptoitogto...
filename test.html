@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>flex</title>
     <style>
 
       body{
@@ -63,7 +63,7 @@
             border: 4px solid red;
             background: blue;
             border-radius: 50%;
-            box-shadow: 0 0 100px grey;
+           
         }
     </style>
 </head>
@@ -71,7 +71,7 @@
 
     <div class="flex-container">
         <div class="one"></div>
-        <div class="two"></div>
+        <div class="two">10</div>
         <div class="three"></div>
     </div>
 
@@ -93,9 +93,36 @@
 
     <label for="input">what is the password</label><br>
     <!-- Added oninput listener to correctly trigger button color logic -->
-    <input id="input" type="text" oninput="inputvalue()">
-    <button onclick="passwd()" type="button" id="button" style="background-color: red; ">submit</button><br>
-    <strong id="text"></strong>
+    <input id="input" type="password"   placeholder="67" oninput="inputvalue()">
+    <button
+    onclick="passwd()" type="button"  id="button" style="background-color: red; " disabled>submit</button><br>
+    <strong id="text"></strong><br>
+
+    <p>Centipedes are predatory arthropods belonging to the class Chilopoda of the subphylum Myriapoda, an arthropod group which includes millipedes and other multi-legged animals. Centipedes are elongated segmented animals with one pair of legs per body segment.  </p>
+
+    <em>the password here is different</em><br>
+
+     <input id="input2" type="password" placeholder="67" oninput="inputvalue2()">
+    <button onclick="passwd2()"  type="button" id="button2" style="background-color: red; " disabled>submit</button><br>
+    <strong id="text2"></strong>
+
+    <details><summary>hint</summary>
+
+        <pre>
+
+    how many circles are there
+
+    how many sqaures
+
+    what number is in the middle  sqaure
+
+    for the first input your nswer is like this 6....7
+
+    for the second input your answer is like this ..67..
+
+</pre>
+
+    </details>
 
     <script>
         let firstname = "Bryan";
@@ -104,7 +131,7 @@
         let text = document.getElementById('text')
                 
         let input = document.getElementById('input');
-        let password = "9310"; 
+        let password = "693107"; 
         let button = document.getElementById('button');
 
         function passwd() {
@@ -113,6 +140,7 @@
                 text.textContent = "correct";
             } else {
                 button.style.backgroundColor = "red";
+                button.disabled = true;
                 input.value = "";
                 text.textContent = "that is wrong";
             }
@@ -121,8 +149,39 @@
         function inputvalue() {
           if (input.value.trim() !== "") {
               button.style.backgroundColor = "lime";
+              button.disabled = false;
           } else {
               button.style.backgroundColor = "red";
+              button.disabled = true;
+          }
+        }
+
+        const destination2 = "animal.html";
+        let text2 = document.getElementById('text2')
+                
+        let input2 = document.getElementById('input2');
+        let password2 = "936710"; 
+        let button2 = document.getElementById('button2');
+
+        function passwd2() {
+            if (input2.value === password2) {
+                window.location.href = destination2;
+                text2.textContent = "correct";
+            } else {
+                button2.style.backgroundColor = "red";
+                button2.disabled = true;
+                input2.value = "";
+                text2.textContent = "that is wrong";
+            }
+        }
+
+        function inputvalue2() {
+          if (input2.value.trim() !== "") {
+              button2.style.backgroundColor = "lime";
+              button2.disabled = false;
+          } else {
+              button2.style.backgroundColor = "red";
+              button2.disabled = true;
           }
         }
 
@@ -137,5 +196,8 @@
         const message = favoriteAnimal("🐺 Wolf 🐺 ");
         console.log(message);
     </script>
+
+   
+
 </body>
 </html>

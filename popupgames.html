@@ -120,7 +120,7 @@
 <body> 
     
     <details><summary>check xp</summary>
-        <div id="xpbox"> <strong><em>xp: <span id="xp">99</span></em></strong></div>
+        <div id="xpbox"> <strong><em>xp: <span id="xp">0</span></em></strong></div>
     </details>
 
     <strong><a href="shootzombie.html">previous game</a></strong>
@@ -161,6 +161,9 @@ Click me to display Date and Time.</button>
 <br>
 
 <button onclick=""></button>
+<details style="text-align: center;"><summary >buy 10xp</summary>
+<button onclick="buyxp()" >10 coins</button>
+</details>
 
 
     <script>
@@ -168,7 +171,7 @@ Click me to display Date and Time.</button>
         let level = 1;
         let coinIcon = document.getElementById("coin-icon");
         let coinMessage = document.getElementById("coinmessage");
-        let xp = 99;
+        let xp = 0;
 
         coinIcon.addEventListener("click", function() {
 
@@ -180,6 +183,15 @@ Click me to display Date and Time.</button>
             
 
         }});
+
+        function buyxp(){
+
+            if (xp >= 10) {
+                xp += 10;
+                coins -= 10;
+                
+            }
+        }
 
         
 

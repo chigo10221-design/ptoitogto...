@@ -71,6 +71,7 @@
             width: 100px;
             margin: 5px;
             cursor: pointer;
+           
         
         }
 
@@ -156,6 +157,7 @@
      <button onclick="changeBackgroundColor('skyblue')">darkskyblue</button>
      <button onclick="changeBackgroundColor('darkgray')">darkgray</button>
      <button onclick="changeBackgroundColor('darksalmon')">darksalmon</button>
+     <button onclick="changeBackgroundColor('darkslateblue')">darkslateblue</button>
 
      <br>
 
@@ -164,6 +166,7 @@
      <button onclick="changeBackgroundColor('lightgreen')">llightgreen</button>
      <button onclick="changeBackgroundColor('lightblue')">lightskyblue</button>
      <button onclick="changeBackgroundColor('lightgray')">lightgray</button>
+     <button onclick="changeBackgroundColor('lightsteelblue')">lightsteelblue</button>
 
      <br>
 
@@ -174,6 +177,17 @@
      <button onclick="changeBackgroundColor('darkcyan')">darkcyan</button>
      <button onclick="changeBackgroundColor('indianred')">indianred</button>
      <button onclick="changeBackgroundColor('lavender')">lavender</button>
+     <button onclick="changeBackgroundColor('hotpink')">hotpink</button>
+     <button onclick="changeBackgroundColor('lawngreen')">lawngreen</button>
+     <button onclick="changeBackgroundColor('deepskyblue')">deepskyblue</button>
+     
+
+     
+     <br>
+
+     <em>or pick any color here</em> <br> <input onchange="changeBackgroundColor2(this.value)" type="color" value="#000">
+
+     <br>
 
      
      <a href="https://www.freecodecamp.org/" target="_blank"><img onclick="changeBackgroundImage('freecodecamp.png')" src="freecodecamp.png" height="310" width="425"> <br>  learn to code with freecoecamp
@@ -209,6 +223,10 @@
         document.body.style.backgroundPosition = "center";
         document.body.style.backgroundSize = "cover";
 
+    }
+
+    function changeBackgroundColor2(type){
+        document.body.style.backgroundColor = type;
     }
 
 
