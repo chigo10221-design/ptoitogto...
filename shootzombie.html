@@ -13,6 +13,7 @@
             color: white;
             font-family: sans-serif;
             text-align: center;
+            cursor:crosshair;
         }
 
         a{
@@ -41,6 +42,12 @@
             color: black;
             padding: 2px 4px;
         }
+
+        ::selection{
+    background: black;
+    color: white;
+    font-size: 10px;
+}
 
     </style>
 
@@ -71,7 +78,7 @@
 
 <script>
     let player = document.getElementById("player");
-    let playerSpeed = 10;
+    let playerSpeed = 15;
 
     // Automatically focus the player so keyboard inputs register immediately
     player.focus();

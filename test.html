@@ -65,6 +65,11 @@
             border-radius: 50%;
            
         }
+
+        #help{
+            cursor: help;
+        }
+        
     </style>
 </head>
 <body>
@@ -98,7 +103,7 @@
     onclick="passwd()" type="button"  id="button" style="background-color: red; " disabled>submit</button><br>
     <strong id="text"></strong><br>
 
-    <p>Centipedes are predatory arthropods belonging to the class Chilopoda of the subphylum Myriapoda, an arthropod group which includes millipedes and other multi-legged animals. Centipedes are elongated segmented animals with one pair of legs per body segment.  </p>
+    <p>  </p>
 
     <em>the password here is different</em><br>
 
@@ -106,23 +111,25 @@
     <button onclick="passwd2()"  type="button" id="button2" style="background-color: red; " disabled>submit</button><br>
     <strong id="text2"></strong>
 
-    <details><summary>hint</summary>
+    <details id="help"><summary>hint</summary>
 
         <pre>
 
-    how many circles are there
+    1. how many circles are there
 
-    how many sqaures
+    2. how many sqaures
 
-    what number is in the middle  sqaure
+    3. what number is in the middle  sqaure
 
-    for the first input your nswer is like this 6....7
+    for the first input your answer is like this 61237
 
-    for the second input your answer is like this ..67..
+    for the second input your answer is like this 12673
 
 </pre>
 
     </details>
+
+    <p></p>
 
     <script>
         let firstname = "Bryan";

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="shootingstar.png">
+    <title> Image</title>
+
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            font-family: sans-serif;
+            text-align: center;
+        }
+
+
+        a{
+        color: red;
+        text-decoration-line: none;
+        }
+
+        a:hover{
+            color: yellow;
+        }
+
+        a:active{
+            color: blue;
+        }
+
+        img{
+            border: 5px solid red;
+            border-radius: 20%;
+            box-shadow: 0 0 50px yellow, 0 0 100px blue;
+            margin: 10px;
+            
+        }
+
+        em{
+            color: navy;
+        }
+
+        button{
+            color: white;
+            background: black;
+            border: 5px solid white;
+            border-radius: 10%;
+            height: 50px;
+            width: 150px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            color: grey;
+            background: black;
+            border: 5px solid grey;
+            border-radius: 10%;
+            height: 50px;
+            width: 100px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        button:active{
+            color: black;
+            background: white;
+            border: 5px solid black;
+            border-radius: 10%;
+            height: 50px;
+            width: 100px;
+            margin: 5px;
+            cursor: pointer;
+           
+        
+        }
+
+        
+
+
+
+    </style>
+</head>
+<body>
+<a href="test.html">go back</a>
+<br>
+   <a href="opposite.html">play</a>  
+
+     <h1><em>here is the image section of the page:</em></h1>
+
+     <img onclick="changeBackgroundImage('firefoxwithaheart.png')" src="firefoxwithaheart.png" alt="Firefox with a heart" height="310" width="310" style="cursor: pointer;">
+
+
+     <img onclick="changeBackgroundImage('firefoxrunning.png')" src="firefoxrunning.png" alt="Firefox running" height="310" width="450" style="cursor: pointer;">
+
+     <br>
+
+     <img onclick="changeBackgroundImage('myunbutudarkstyle.png')" src="myunbutudarkstyle.png" alt="My Ubuntu dark style" height="310" width="350" style="cursor: pointer;">
+
+     <img onclick="changeBackgroundImage('myunbutulightstyle.png')" src="myunbutulightstyle.png" alt="My Ubuntu light style" height="310"  width="350" style="cursor: pointer;">
+
+     <br>
+
+     <img onclick="changeBackgroundImage('firefoxtail.png')" src="firefoxtail.png" alt="Firefox tail" height="310"  width="310" style="cursor: pointer;">
+
+      <img onclick="changeBackgroundImage('firefoxjumping.png')" src="firefoxjumping.png" alt="Firefox jumping" height="150"  width="310" style="cursor: pointer;">
+
+     <br>
+
+     <h1><em>here you can change the background color of the page by clicking on the buttons below:</em></h1>
+
+     <br>
+
+     
+     <button onclick="changeBackgroundColor('red')">red</button>
+     <button onclick="changeBackgroundColor('orange')">orange</button>
+     <button onclick="changeBackgroundColor('yellow')">yellow</button>
+     <button onclick="changeBackgroundColor('lime')">lime</button>
+     <button onclick="changeBackgroundColor('blue')">blue</button>
+     <button onclick="changeBackgroundColor('aqua')">aqua</button>
+     <button onclick="changeBackgroundColor('purple')">purple</button>
+     <button onclick="changeBackgroundColor('dodgerblue')">dodgerblue</button>
+     <button onclick="changeBackgroundColor('firebrick')">firebrick</button>
+     <button onclick="changeBackgroundColor('pink')">pink</button>
+     <button onclick="changeBackgroundColor('gold')">gold</button>
+     <button onclick="changeBackgroundColor('grey')">grey</button>
+     <button onclick="changeBackgroundColor('black')">black</button>
+     <button onclick="changeBackgroundColor('white')">white</button>
+     <button onclick="changeBackgroundColor('green')">green</button>
+     <button onclick="changeBackgroundColor('aquamarine')">aquamarine</button>
+     <button onclick="changeBackgroundColor('blueviolet')">blueviolet</button>
+     <button onclick="changeBackgroundColor('azure')">azure</button>
+     <button onclick="changeBackgroundColor('brown')">brown</button>
+     <button onclick="changeBackgroundColor('bisque')">bisque</button>
+     <button onclick="changeBackgroundColor('aliceblue')">aliceblue</button>
+     <button onclick="changeBackgroundColor('antiquewhite')">antiquewhite</button>
+     <button onclick="changeBackgroundColor('beige')">beige</button>
+     <button onclick="changeBackgroundColor('burlywood')">burlywood</button>
+     <button onclick="changeBackgroundColor('chocolate')">chocolate</button>
+     <button onclick="changeBackgroundColor('crimson')">crimson</button>
+     <button onclick="changeBackgroundColor('coral')">coral</button>
+     <button onclick="changeBackgroundColor('cornflowerblue')">cornflowerblue</button>
+     <button onclick="changeBackgroundColor('chartreuse')">chartreuse</button>
+     <button onclick="changeBackgroundColor('royalblue')">royalblue</button>
+     <button onclick="changeBackgroundColor('peachpuff')">peachpuff</button>
+     <button onclick="changeBackgroundColor('silver')">silver</button>
+     <button onclick="changeBackgroundColor('snow')">snow</button>
+     <button onclick="changeBackgroundColor('gray')">gray</button>
+
+     <br>
+
+     <button onclick="changeBackgroundColor('darkred')">darkred</button>
+     <button onclick="changeBackgroundColor('darkorange')">darkorange</button>
+     <button onclick="changeBackgroundColor('darkblue')">darkblue</button>
+     <button onclick="changeBackgroundColor('darkgrey')">darkgrey</button>
+     <button onclick="changeBackgroundColor('darkgreen')">darkgreen</button>
+     <button onclick="changeBackgroundColor('skyblue')">darkskyblue</button>
+     <button onclick="changeBackgroundColor('darkgray')">darkgray</button>
+     <button onclick="changeBackgroundColor('darksalmon')">darksalmon</button>
+     <button onclick="changeBackgroundColor('darkslateblue')">darkslateblue</button>
+
+     <br>
+
+     <button onclick="changeBackgroundColor('lightblue')">lightblue</button>
+     <button onclick="changeBackgroundColor('lightgrey')">lightgrey</button>
+     <button onclick="changeBackgroundColor('lightgreen')">llightgreen</button>
+     <button onclick="changeBackgroundColor('lightblue')">lightskyblue</button>
+     <button onclick="changeBackgroundColor('lightgray')">lightgray</button>
+     <button onclick="changeBackgroundColor('lightsteelblue')">lightsteelblue</button>
+
+     <br>
+
+     <button onclick="changeBackgroundColor('deeppink')">deeppink</button>
+     <button onclick="changeBackgroundColor('yellowgreen')">yellowgreen</button>
+     <button onclick="changeBackgroundColor('salmon')">salmon</button>
+     <button onclick="changeBackgroundColor('cyan')">cyan</button>
+     <button onclick="changeBackgroundColor('darkcyan')">darkcyan</button>
+     <button onclick="changeBackgroundColor('indianred')">indianred</button>
+     <button onclick="changeBackgroundColor('lavender')">lavender</button>
+     <button onclick="changeBackgroundColor('hotpink')">hotpink</button>
+     <button onclick="changeBackgroundColor('lawngreen')">lawngreen</button>
+     <button onclick="changeBackgroundColor('deepskyblue')">deepskyblue</button>
+     
+
+     
+     <br>
+
+     <em>or pick any color here</em> <br> <input onchange="changeBackgroundColor2(this.value)" type="color" value="#000">
+
+     <br>
+
+     
+     <a href="https://www.freecodecamp.org/" target="_blank"><img onclick="changeBackgroundImage('freecodecamp.png')" src="freecodecamp.png" height="310" width="425"> <br>  learn to code with freecoecamp
+     
+            </a> 
+
+            <h1><em>or</em></h1>
+            
+
+<a href="https://www.w3schools.com/" target="_blank"><img onclick="changeBackgroundImage('w3schools.png')" src="w3schools.png" height="310" width="425"> <br> code with w3schools 
+     
+            </a> 
+
+        
+            <br>
+
+<a href="https://www.theodinproject.com/" target="_blank"><img onclick="changeBackgroundImage('theodinproject.png')" src="theodinproject.png" height="310" width="425"> <br> code with the odin project
+     
+            </a> 
+
+<script>
+    function changeBackgroundColor(color){
+
+        document.body.style.backgroundColor = color;
+        document.body.style.backgroundImage = "none"; // Remove background image when changing color
+
+    }
+
+    function changeBackgroundImage(image){
+
+        document.body.style.backgroundImage = "url('" + image + "')";
+        document.body.style.backgroundRepeat = "no-repeat";
+        document.body.style.backgroundPosition = "center";
+        document.body.style.backgroundSize = "cover";
+
+    }
+
+    function changeBackgroundColor2(type){
+        document.body.style.backgroundColor = type;
+    }
+
+
+</script>
+
+
+
+</body>
+</html>

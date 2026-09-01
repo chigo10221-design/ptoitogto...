@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="book.png" type="image/x-icon">
+    <title>Document</title>
+    <style>
+
+body{
+    background-color: black;
+}
+
+
+#bar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0004ff;
+}
+
+#li {
+  float: left;
+  text-align: center;
+  margin-left: 220px;
+}
+
+#li a {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+#li a:hover {
+  background-color: #e1ff00;
+}
+
+.active {
+  background-color: red;
+}
+
+.li a:active {
+  background-color: red;
+}
+
+#text{
+    background: black ;
+    color: white;
+}
+
+#text:focus{
+    background: white;
+    color: black;
+}
+
+::selection{
+    background: black;
+    color: white;
+    font-size: 10px;
+}
+
+    </style>
+</head>
+<body>
+
+    <ul id="bar">
+  <li id="li"><a href="animal.html">Animals</a></li>
+  <li id="li"><a href="notepad.html" class="active">Note</a></li>
+  <li id="li"><a href="pro.html" >Learn html</a></li>
+   <li id="li"><a href="popupgames.html" >games</a></li>
+</ul>
+    
+    <textarea name="text" id="text" rows="42" cols="210"></textarea>
+
+
+</body>
+</html>

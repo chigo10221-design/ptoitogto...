@@ -46,6 +46,12 @@
         a:active{
             color: blue;
         }
+
+        ::selection{
+    background: black;
+    color: white;
+    font-size: 10px;
+}
     </style>          
     
 </head> 
@@ -68,14 +74,12 @@
         let cells = gameBoard.getElementsByTagName('div');
         let currentPlayer = 'X'; 
         let lastPlayer = 'Y';
-        let cellClicked = Array(9).fill(false); 
-        let gameState = Array(9).fill(null); 
         let gameActive = true; 
-        let moves = 0; 
+        
 
      currentPlayer.addEventListener(mousemove, function() {
         if (gameActive) {
-            // Game logic for mouse movement
+            c
         }
      });
         

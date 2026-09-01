@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="game.png">
     <title> Arcade Mini-Games</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide">
     <style>
         body {
             text-align: center;
@@ -92,6 +93,10 @@
             color: yellow;
         }
 
+        #moneyCount{
+            color: lime;
+        }
+
 
         #xpbox{
             float: right;
@@ -115,9 +120,62 @@
             
         }
 
+        #text{
+            color: lime;
+            font-family: "Audiowide", sans-serif;
+        }
+
+        #bar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0004ff;
+  position: sticky;
+}
+
+#li {
+  float: left;
+  text-align: center;
+  margin-left: 220px;
+}
+
+#li a {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+#li a:hover {
+  background-color: #e1ff00;
+}
+
+.active {
+  background-color: red;
+}
+
+.li a:active {
+  background-color: red;
+}
+
+::selection{
+    background: black;
+    color: white;
+    font-size: 10px;
+}
+
     </style>
 </head>
 <body> 
+
+    <ul id="bar">
+  <li id="li"><a href="animal.html" >Animals</a></li>
+  <li id="li"><a href="notepad.html">Note</a></li>
+  <li id="li"><a href="pro.html" >Learn html</a></li>
+  <li id="li"><a href="popupgames.html" class="active" >games</a></li>
+</ul>
     
     <details><summary>check xp</summary>
         <div id="xpbox"> <strong><em>xp: <span id="xp">0</span></em></strong></div>
@@ -126,19 +184,24 @@
     <strong><a href="shootzombie.html">previous game</a></strong>
     <br><br>
 
-    <button onclick="playGame()"> Play <br> Rock, <br> Paper, <br> Scissors </button>
-    <button onclick="playGame2()">Play <br> Fire, <br> Water, <br> Nature </button>
-    <button onclick="playGame3()">Play <br> Dog, <br> Cat, <br> Rat </button>
-    <button onclick="playGame4()">Play <br> Hero, <br> Villain, <br> Sidekick  </button>
-    <button onclick="playGame5()">Play <br>Guess <br> Number <br> Game</button>
+    <button onclick="playGame()"> Play <br> Rock, <br> Paper, <br> Scissors <br><span id="text">FREE</span> </button>
+    <button onclick="playGame2()">Play <br> Fire, <br> Water, <br> Nature <br><span id="text">5$</span> </button>
+    <button onclick="playGame3()">Play <br> Dog, <br> Cat, <br> Rat <br><span id="text">50$</span> </button>
+    <button onclick="playGame4()">Play <br> Hero, <br> Villain, <br> Sidekick <br><span id="text">100$</span> </button>
+    <button onclick="playGame5()">Play <br>Guess <br> Number <br> Game <br><span id="text">125$</span> </button>
 
     <br><br>
   
     <br><br>
     <strong><em>coins: <span id="coinCount">0</span></em></strong>
     <br><br>
+    <strong><em>money: <span id="moneyCount">0</span><span style="color: lime;">$</span></em></strong>
+    <br><br>
+
     <strong><em>level: <span id="level">0</span></em></strong>
     <br><br>
+
+    <button onclick="exchange()">exchange</button> <br>
 
     
 
@@ -160,7 +223,7 @@ Click me to display Date and Time.</button>
 <h1>if you want to play the games, click on the buttons above. You can earn coins by playing the games. The more you play, the more coins you can earn!</h1>
 <br>
 
-<button onclick=""></button>
+<button onclick="checkxp()"></button>
 <details style="text-align: center;"><summary >buy 10xp</summary>
 <button onclick="buyxp()" >10 coins</button>
 </details>
@@ -168,6 +231,7 @@ Click me to display Date and Time.</button>
 
     <script>
         let coins = 0;
+        let money = 0;
         let level = 1;
         let coinIcon = document.getElementById("coin-icon");
         let coinMessage = document.getElementById("coinmessage");
@@ -188,12 +252,15 @@ Click me to display Date and Time.</button>
 
             if (xp >= 10) {
                 xp += 10;
+                updateUI();
                 coins -= 10;
+                updateUI2();
+                updateUI3();
                 
             }
         }
 
-        
+    function checkxp(){   
 
      if (xp >= 0) {
     document.getElementById("xpbox").style.border = "5px solid red";
@@ -232,11 +299,16 @@ Click me to display Date and Time.</button>
     updateUI()
 }
 
-        
+}         
 
         function updateUI() {
             document.getElementById("coinCount").innerText = coins;
     }
+
+    function updateUImn() {
+            document.getElementById("moneyCount").innerText = money;
+    }
+
 
      function updateUI2() {
             document.getElementById("level").innerText = level;
@@ -244,8 +316,21 @@ Click me to display Date and Time.</button>
 
     function updateUI3() {
             document.getElementById("xp").innerText = xp;
+            checkxp()
     }
       
+    function exchange(){
+        if(coins === 0){
+            alert('0 is nothing')
+        } else {
+        money = coins;
+        coins = 0;
+    updateUI();
+    updateUImn();
+    }
+    }
+
+
    function levelup() {
     
     
@@ -299,12 +384,12 @@ Click me to display Date and Time.</button>
         }
 
         function playGame2() {
-            if (coins < 5) {
-                alert("You need at least 5 coins to play this tier.");
+            if (money < 5) {
+                alert("You need at least 5$ to play this tier.");
                 return;
             }
 
-            coins -= 5; // Deduct entry fee for tier 2
+            money -= 5; // Deduct entry fee for tier 2
 
             const rawInput = prompt("Enter your choice (fire, water, or nature):");
             if (!rawInput) return;
@@ -345,12 +430,12 @@ Click me to display Date and Time.</button>
         }
 
         function playGame3() {
-            if (coins < 50) {
-                alert("You need at least 50 coins to play this tier.");
+            if (money < 50) {
+                alert("You need at least 50$  to play this tier.");
                 return;
             }
 
-            coins -= 50; // Deduct entry fee for tier 3
+            money -= 50; // Deduct entry fee for tier 3
 
             const rawInput = prompt("Enter your choice (dog, cat, or rat):");
             if (!rawInput) return;
@@ -394,12 +479,12 @@ Click me to display Date and Time.</button>
         
 
         function playGame4() {
-            if (coins < 100) {
-                alert("You need at least 100 coins to play this tier.");
+            if (money < 100) {
+                alert("You need at least 100$ coins to play this tier.");
                 return;
             }
 
-            coins -= 100; // Deduct entry fee for tier 4
+            money -= 100; // Deduct entry fee for tier 4
 
             const rawInput = prompt("Enter your choice (hero, villain, or sidekick):");
             if (!rawInput) return;
@@ -440,13 +525,13 @@ Click me to display Date and Time.</button>
         }
 
         function playGame5() {
-            if (coins < 125) {
-                alert("You need at least 125 coins to play this tier.");
+            if (money < 125) {
+                alert("You need at least 125$ to play this tier.");
                 return;
                 
             }
 
-            coins -= 125; // Deduct entry fee for tier 5
+            money -= 125; // Deduct entry fee for tier 5
 
             const rawInput = prompt("guess the number between 1 and 10:");
              if (!rawInput) return;

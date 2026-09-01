@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="animal.png">
+    <link rel="stylesheet" href="animal.css">
+    <title>Animals</title>
+
+    <style>
+        a{
+            color: blue;
+            text-decoration: none;
+        }
+        
+        a:hover{
+            color: red;
+        }
+
+        a:active{
+            color: yellow;
+        }
+
+        nav {
+            border: 3px double black;
+        }
+
+        hr{
+            border: 1px solid black;
+        }
+
+        img:hover{
+            transform: scale(1.5);
+        }
+
+        img:active{
+            transform: scale(2);
+        }
+
+        button{
+            padding: 15px 5px;
+            border: 5px double black;
+            border-radius: 10px;
+            color: white;
+            background: linear-gradient(to right, aqua, rgb(234, 0, 255) );
+        }
+
+        button:hover{
+            background: linear-gradient(to right, red, blue );
+        }
+
+        button:active{
+            background: linear-gradient(to right, purple, yellow );
+        }
+
+        h1{
+            border: 5px solid rgb(87, 87, 87);
+            background-color: rgb(196, 196, 196);
+        }
+
+        section{
+            background: rgb(177, 177, 177);
+            border: 5px solid rgb(63, 63, 63);
+        }
+
+        hr{
+            border: 1px solid grey ;
+        }
+
+        
+#bookmark{
+    color: #00ffff;
+}
+
+#text {
+    background: #8fe0a2;
+    border-left: 5px solid #005308;
+    float: right;
+    width: 250px;       
+    padding: 10px;      
+}
+
+#danger{
+    background: #e08f8f;
+    border-left: 5px solid #530000;
+    float: right;
+    width: 250px;       
+    padding: 10px;      
+}
+
+#warning{
+    background: #e0e08f;
+    border-left: 5px solid #4d5300;
+    float: right;
+    width: 250px;       
+    padding: 10px;      
+}
+
+
+#danger1 {
+    background: #e08f8f;
+    border-left: 5px solid #530000;
+    float: right;
+    clear: right; 
+    width: 250px;       
+    padding: 10px;      
+    margin-bottom: 10px; 
+}
+
+#warning1{
+    background: #e0e08f;
+    border-left: 5px solid #4d5300;
+    float: right;
+    clear: right; 
+    width: 250px;       
+    padding: 10px; 
+    margin-bottom: 10px;     
+}
+
+#text1 {
+    background: #8fe0a2;
+    border-left: 5px solid #005308;
+    float: right;
+    clear: right; 
+    width: 250px;       
+    padding: 10px;    
+    margin-bottom: 10px;  
+}
+
+
+aside{
+    float: right;
+    margin-left: 10px;
+}
+
+textarea{
+    background-color: #000;
+    color: #fff;
+}
+        
+
+
+    </style>
+
+</head>
+<body>
+
+     
+    
+  <nav id="nav" style="float: left; background-color: gray; padding: 5px;position: fixed;text-align: center;">
+    <ul style="list-style-type: none; margin: 0; padding: 0;">
+        <li><a href="#velvetworms" id="bookmark">Velvet worms</a></li>
+        <hr>
+        <li><a href="#scorpions" id="bookmark">Scorpions</a></li>
+        <hr>
+        <li><a href="#spiders" id="bookmark">Spiders</a></li>
+        <hr>
+        <li><a href="#dogs" id="bookmark">Dogs</a></li>
+        <hr>
+        <li><a href="#cats" id="bookmark">Cats</a></li>
+        <hr>
+        <li><a href="#centipedes" id="bookmark">Centipedes</a></li>
+        <hr>
+        <li><a href="#milipedes" id="bookmark">Milipedes</a></li>
+        <hr>
+        <li><a href="#bats" id="bookmark">Bats</a></li>
+        <hr>
+        <li><a href="#weasels" id="bookmark">Weasels</a></li>
+        <hr>
+        <li><a href="#wolfs" id="bookmark">Wolfs</a></li>
+        <hr>
+    </ul>
+</nav> 
+
+<aside><textarea name="tex" id="tex" rows="13"></textarea>
+</aside>
+
+<h1 style="text-align: center;">About animals <br> <label for="color">click to change background color</label> <br> <input onchange="changeBackgroundColor2(this.value)" value="#000000" type="color" name="color" id="color"> <br> <button id="modebtn" onclick="togglemode()"> Turn dark Mode</button></h1> 
+
+
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="velvetworms">Velvet worms</h2>
+    <p style="margin-left: 50px;">Onychophora, commonly known as velvet worms, is a phylum of long, soft-bodied, many-legged animals. In appearance, they have variously been compared to worms with legs, caterpillars, and slugs. All living onychophorans prey upon other invertebrates, which they catch by ejecting an adhesive slime. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Onychophora">velvet worm</a> here. <p id="text">i call them alien worms because of how they look and thats how i heard them named</p></p>
+    <p>here is a picture of them:</p><img src="velvet worms.png" style="color: gray;" alt="velvet worm" height="250"><img src="velvet worm 2.png" style="color: gray;" alt="and second velvet worm" height="250">  
+</section> 
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="scorpions">Scorpions</h2>
+    <p style="margin-left: 50px;"> Scorpions are predatory arachnids with eight legs with a pair of pincers and a narrow, segmented tail, often carried in a forward curve over the back and always ending with a stinger.  want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Scorpions">scorpions</a> here. <p id="danger">stay away from them</p> </p>
+    <p> here is a picture of them:</p><img src="scorpions.png" style="color: grey;" alt="scorpion" height="250" width="350"> <img src="scorpion2.png" style="color: grey;" alt="and second scorpion" height="250" width="350">
+</section> 
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="spiders">Spiders</h2>
+    <p style="margin-left: 50px;"> Spider are eight-legged air-breathing animal. It is an arachnid , not an insect. Spiders have two body parts, fangs to inject venom, and special glands to make silk. They live all over the world and help control bug numbers. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Spiders">spiders</a> here.  <p id="danger"> this things are dangerous and thier webs are so hard to see so don't think that spiders fly</p> </p>
+    <p>here is a picture of them:</p><img src="spider.png" style="color: grey;" alt="spider" height="250" width="350"> <img src="spider2.png" style="color: grey;" alt="and second spider" height="250" width="350"> 
+</section>
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="dogs">Dogs</h2>
+    <p style="margin-left: 50px;"> Dogs are domesticated descendant of wolves. Also called the domestic dog,they are mammals, it was selectively bred during the Late Pleistocene by hunter-gatherers. Dogs and the modern gray wolf share a common ancestor. they are, four-legged meat-eating mammal with fur and a tail. People keep dogs as pets or train them to work, hunt, and guard. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Dogs">dog</a> here. <p id="danger">stay away from stray dogs as some have rabies and some are dangerous</p> </p>
+    <p>here is a picture of them:</p><img src="dogs.png" style="color: grey;" alt="dog" height="250" width="350"><img src="dog2.png" style="color: grey;" alt=" and second dog" height="250" width="350"> 
+</section>
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="cats">Cats</h2>
+    <p style="margin-left: 50px;"> Cats are small, furry, meat-eating animal with four legs, a tail, and sharp claws. People often keep cats as house pets or to catch mice. The word can also mean any animal in the cat family, such as a lion or a tiger. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Cats">cat</a> here. <p id="text1">cats have many joints and are flexible</p> <p id="warning1"> it is not all the time they fall they take no fall damage </p></p>
+    <p>here is a picture of them:</p><img src="cat.png" style="color: grey;" alt="cat" height="250" width="250"><img src="cat2.png" style="color: grey;" alt=" and second cat" height="250" width="250"> 
+</section>
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="centipedes">Centipedes</h2>
+    <p style="margin-left: 50px;"> Centipedes are predatory arthropods belonging to the class Chilopoda of the subphylum Myriapoda, an arthropod group which includes millipedes and other multi-legged animals. Centipedes are elongated segmented animals with one pair of legs per body segment. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Centipedes">centiedes</a> here.<p id="danger"> this things are dangerous and hard to see</p> </p>
+    <p>here is a picture of them:</p><img src="centipedes.png" style="color: grey;" alt="centipede" height="250" width="350"><img src="centipedes2.png" style="color: grey;" alt=" and second centipede" height="250" width="350"> 
+</section>
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="milipedes">Milipedes</h2>
+    <p style="margin-left: 50px;"> Millipedes are slow-moving, multi-legged arthropods belonging to the scientific class Diplopoda. The name translates from Latin to "thousand feet", though most species actually have between 40 and 400 legs. They play a vital role in nature as decomposers, chewing up dead leaves and organic matter to enrich the soil. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Millipede">milipedes</a> here. <p id="text">milipedes are not posionious also milipedes are diffrent with centipedes if you want know the diference look at thier antennae and the shape of thier body</p> </p>
+    <p>here is a picture of them:</p><img src="milipede.png" style="color: grey;" alt="milipede" height="250" width="350"><img src="milipede2.png" style="color: grey;" alt=" and second milipede" height="250" width="350"> 
+</section>
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="bats">Bats</h2>
+    <p style="margin-left: 50px;"> Bats are winged mammals, the only mammals capable of true and sustained flight. Bats are more agile in flight than most birds, using long, spread-out digits covered with a thin membrane or patagium. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Bats">bats</a> here. <p id="danger1">bats are dangerous and some have rabies some suck blood</p> <p id="text1">that doesn't mean bats make you vampires</p> </p>
+    <p>here is a picture of them:</p><img src="bat.png" style="color: grey;" alt="bat" height="250" width="350"><img src="bat2.png" style="color: grey;" alt=" and second bat" height="250" width="350"> 
+</section>
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="weasels">Weasels</h2>
+    <p style="margin-left: 50px;"> Weasels are the UK's smallest carnivore. They like to eat voles, mice and small birds. They belong to a group of animals known as mustelids, which means they have a long body and short legs and are related to otters and stoats. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Weasels">weasels</a> here. <p id="warning">if you provoke a weasel it gets aggresive</p> </p>
+    <p>here is a picture of them:</p><img src="weasel.png" style="color: grey;" alt="weasel" height="250" width="350"><img src="weasel2.png" style="color: grey;" alt=" and second weasel" height="250" width="350"> 
+</section>
+
+<section style="margin-left: 120px;">
+    <h2 style="text-align: center;" id="wolfs">Wolfs</h2>
+    <p style="margin-left: 50px;"> a wild carnivorous mammal which is the largest member of the dog family, living and hunting in packs. It is native to both Eurasia and North America, but is much persecuted and has been widely exterminated. want to learn more click the link <a target="_blank" href="https://en.wikipedia.org/wiki/Wolf">wolfs</a> here. <p id="warning">don't look at the eyes or you want to fight</p> </p>
+    <p>here is a picture of them:</p><img src="wolf1.png" style="color: grey;" alt="wolf" height="250" width="350"><img src="wolf2.png" style="color: grey;" alt=" and second wolf" height="250" width="350"> 
+</section>
+
+<script>
+    function togglemode() {
+        let body = document.body;
+        let btn = document.getElementById('modebtn');
+        let nav = document.getElementById('nav');
+        let tex = document.getElementById('tex') 
+        
+        // Checks current background color and toggles it
+        if (body.style.backgroundColor === "black") {
+
+            body.style.backgroundColor = "white";
+            body.style.color = "black";
+            btn.textContent = "Turn dark Mode";
+            nav.style.backgroundColor = "black";
+            tex.style.backgroundColor = "black";
+            tex.style.color = "white";
+
+
+        } else {
+
+            body.style.backgroundColor = "black";
+            body.style.color = "white";
+            btn.textContent = "Turn light Mode";
+            nav.style.backgroundColor = "white";
+            tex.style.backgroundColor = "white";
+            tex.style.color = "black";
+
+        }
+    }
+
+       function changeBackgroundColor2(type){
+        document.body.style.backgroundColor = type;
+
+        
+    }
+
+    
+</script>
+
+<a href="test.html">go back to begining</a>
+
+</body>
+</html>

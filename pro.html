@@ -5,143 +5,70 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <link rel="icon" type="image/png" href="elctric.png">
     <title> Electro </title>
-   
-    
+    <link rel="stylesheet" href="pro.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia&effect=fire|neon|outline|emboss|shadow-multiple">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide">
+    <title>Animals</title>
 
-<style>
-body{
-    text-align: center;
-    background: black;
-  }
+    <style>
 
-h1 {
-    color: #ff0000;
+          body {
+  font-family: "Sofia", sans-serif;
 }
 
-h2 {
-    color: rgb(255, 81, 0);
+#bar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0004ff;
 }
 
-h3 {
-    color: hsl(57, 100%, 50%);
+#li {
+  float: left;
+  text-align: center;
+  margin-left: 220px;
 }
 
-h4 {
-    color: #00ff00;
+#li a {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
 }
 
-h5 {
-    color: rgb(0, 247, 255);
+#li a:hover {
+  background-color: #e1ff00;
 }
 
-h6 {
-    color: hsl(251, 100%, 50%);
-}
-
-p {
-    color: #9000ff;
-}
-
-em {
-    color: rgb(34, 0, 186);
-}
-
-strong {
-    color: hsl(0, 0%, 42%);
-}
-
-ol{
-  color: #ff0000 ;
-}
-
-ul{
-  color: rgb(234, 255, 0);
-}
-
-
-        a{
-        color: red;
-        text-decoration: none;
-        }
-
-        a:hover{
-            color: yellow;
-        }
-
-        a:active{
-            color: blue;
-        }
-
-      
-
-        .tags div{
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding: 10px;
-            text-align: center;
-            margin-bottom: 50px;
-            margin-left: 725px;
-            color: white;
-            outline: 5px solid white;
-            border: 4px solid black;
-            background-color: white;
-            width: 50px;
-            height: 50px;
-        }
-
-        thead, tr, table, th, td {
-           border: 5px solid white;
-            border-collapse: collapse;
-            padding: 10px;
-            text-align: center;
-            justify-content: center;
-            color: white;
-            margin-left: 450px;
-            border-style: solid;
-            border-color: white;
-        }
-
-        tr:nth-child(even) {
-  background-color: gray;
-}
-
-td:hover{
+.active {
   background-color: red;
-
 }
 
-th:hover{
+.li a:active {
   background-color: red;
-
 }
 
-td:active{
-    background-color: blue;
-}
+    </style>
 
-th:active{
-    background-color: blue;
-}
+    <ul id="bar">
+  <li id="li"><a href="animal.html" >Animals</a></li>
+  <li id="li"><a href="notepad.html">Note</a></li>
+  <li id="li"><a href="pro.html" class="active">Learn html</a></li>
+   <li id="li"><a href="popupgames.html"  >games</a></li>
+</ul>
 
-
-hr{
-    border: 3px solid white;
-    margin: 10px;
-}
-
-
-</style>
 
     </head>
 
     <body>
-        <h1>Hello World</h1>
+        <h1 class="font-effect-fire" >Hello World</h1>
         <p>Hello Welcome To My</p>
 
         <p>My First Webpage!</p>
 
-        <div class="tags">
+        <div  class="tags font-effect-neon">
           
             <div><h1>h1</h1></div>
             <div><h2>h2</h2></div>
@@ -157,23 +84,44 @@ hr{
 
         </div>
         
-         <h2>the meaning of ol (orderly lines) and ul (unorerly lines) <br>
+         <h2 class="font-effect-outline">the meaning of ol (orderly lines) and ul (unorerly lines) <br>
              will be showned at the examples look and understand it <br>
              this is simple . <br>
             if you want to know the meaning just look at the <strong>examples</strong></h2>
 
-                <em><h1><strong>ol</strong></h1></em>
+                <em class="font-effect-emboss"><h1><strong>ol</strong></h1></em>
 
-              <ol>
+              <ol class="font-effect-shadow-multiple" >
                 <h1><em><li>use numbers</li></em></h1>
                 <h1><em><li>listed</li></em></h1>
+                <h1><em><li>has 4 common types</li></em></h1>
               </ol>
 
-                <em><h1><strong>ul</strong></h1></em>
+              <em class="font-effect-emboss"><h1><strong>the 4 common types are</strong></h1></em>
 
-              <ul>
+
+              <ol class="font-effect-shadow-multiple" >
+                <h1><em><li style="list-style-type: upper-roman;">upper-roman</li></em></h1>
+                <h1><em><li style="list-style-type: lower-roman;">lower-roman</li></em></h1>
+                <h1><em><li style="list-style-type: lower-alpha;">lower-alpha</li></em></h1>
+                <h1><em><li style="list-style-type: decimal;">decimal</li></em></h1>
+              </ol>
+
+                <em class="font-effect-emboss"><h1><strong>ul</strong></h1></em>
+
+              <ul class="font-effect-shadow-multiple" >
                 <h1><em><li>use dots</li></em></h1>
                 <h1><em><li>listed</li></em></h1>
+                <h1><em><li>has 3 common types</li></em></h1>  
+              </ul>
+
+              <em class="font-effect-emboss"><h1><strong>the 3 common types are</strong></h1></em>
+
+
+              <ul class="font-effect-shadow-multiple" >
+                <h1><em><li style="list-style-type: circle;">circle</li></em></h1>
+                <h1><em><li style="list-style-type: disc;">disc</li></em></h1>
+                <h1><em><li style="list-style-type: square;">square</li></em></h1>
               </ul>
 <br>
 <h2>a void element is an element that does not have a closing tag</h2>
@@ -181,7 +129,7 @@ hr{
 
 <h2>here is a table that shows the meaning of some codes in html and their actions and if they are void or not void</h2>
 
-<table id="table">
+<table id="table" >
 
 
 <thead>
@@ -194,36 +142,10 @@ hr{
 
 <tbody>
     <tr>
-        <td>&lt;h1&gt;</td>
-        <td>is usualy big so it explains the topic</td>
+        <td>&lt;h1&gt; - &lt;h2&gt;</td>
+        <td>explains the headings</td>
         <td>not void</td>
     </tr>
-    <tr>
-        <td>&lt;h2&gt;</td>
-        <td>is usually medium it is written as a subheading</td>
-        <td>not void</td>
-    </tr>
-    <tr>
-        <td>&lt;h3&gt;</td>
-        <td>is usually small so it is  used as a paragraph</td>
-        <td>not void</td>
-    </tr>
-    <tr>
-        <td>&lt;h4&gt;</td>
-        <td>is usually smaller same to h3</td>
-        <td>not void</td>
-    </tr>
-    <tr>
-        <td>&lt;h5&gt;</td>
-        <td>is usually even smaller same to h4</td>
-        <td>not void</td>
-    </tr>
-    <tr>
-        <td>&lt;h6&gt;</td>
-        <td>is usually the smallest same to h5</td>
-        <td>not void</td>
-    </tr>
-
     <tr>
         <td>&lt;p&gt;</td>
         <td>is usually used to write a paragraph</td>
@@ -280,9 +202,39 @@ hr{
         <td>is usually used to make an image</td>
         <td>void</td>
     </tr>
+     <tr>
+        <td>&lt;picture&gt;</td>
+        <td>is usually used to make a picture</td>
+        <td>not void</td>
+    </tr>
     <tr>
         <td>&lt;table&gt;</td>
         <td>is usually used to make a table</td>
+        <td>not void</td>
+    </tr>
+    <tr>
+        <td>&lt;th&gt;</td>
+        <td>is usually used to make a table head</td>
+        <td>not void</td>
+    </tr>
+     <tr>
+        <td>&lt;tbody&gt;</td>
+        <td>is usually used to make a table body</td>
+        <td>not void</td>
+    </tr>
+     <tr>
+        <td>&lt;tfoot&gt;</td>
+        <td>is usually used to make a table foot</td>
+        <td>not void</td>
+    </tr>
+     <tr>
+        <td>&lt;tr&gt;</td>
+        <td>is usually used to make a table row</td>
+        <td>not void</td>
+    </tr>
+     <tr>
+        <td>&lt;td&gt;</td>
+        <td>is usually used to make a table data</td>
         <td>not void</td>
     </tr>
        <tr>
@@ -295,7 +247,23 @@ hr{
         <td>is usually used to make an audio</td>
         <td>not void</td>
     </tr>
+     <tr>
+        <td>&lt;small&gt;</td>
+        <td>is usually used to make a text small </td>
+        <td>not void</td>
+    </tr>
+     <tr>
+        <td>&lt;big&gt;</td>
+        <td>is usually used to make a text big <span id="warning">(big is not in html 5)</span></td>
+        <td>not void</td>
+    </tr>
 </tbody>
+<tfoot>
+    <tr>
+    <td colspan="2"><small>html tags amout are</small></td>
+    <td><small>140</small></td>
+    </tr>
+</tfoot>
 </table>
 
 <br>
